@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0073-set-matrix-zeroes) |
 | [0090-subsets-ii](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0090-subsets-ii) |
 | [0179-largest-number](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0179-largest-number) |
+| [0198-house-robber](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0198-house-robber) |
 | [0209-minimum-size-subarray-sum](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0219-contains-duplicate-ii) |
 | [0228-summary-ranges](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0228-summary-ranges) |
@@ -312,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0072-edit-distance](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0072-edit-distance) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0198-house-robber](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0198-house-robber) |
 | [0413-arithmetic-slices](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0413-arithmetic-slices) |
 | [0678-valid-parenthesis-string](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0678-valid-parenthesis-string) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
