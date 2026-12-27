@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0039-combination-sum) |
 | [0041-first-missing-positive](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0041-first-missing-positive) |
+| [0056-merge-intervals](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0073-set-matrix-zeroes) |
 | [0090-subsets-ii](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0090-subsets-ii) |
 | [0179-largest-number](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0179-largest-number) |
@@ -226,6 +227,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0056-merge-intervals) |
 | [0179-largest-number](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0179-largest-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0389-find-the-difference) |
@@ -402,4 +404,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
