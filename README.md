@@ -262,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0060-permutation-sequence](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0060-permutation-sequence) |
+| [0062-unique-paths](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0062-unique-paths) |
 | [0263-ugly-number](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0263-ugly-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0836-rectangle-overlap](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0836-rectangle-overlap) |
@@ -329,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0062-unique-paths) |
 | [0072-edit-distance](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0072-edit-distance) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0198-house-robber) |
@@ -365,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Combinatorics
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0062-unique-paths) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 ## Bracket Sequences
 |  |
