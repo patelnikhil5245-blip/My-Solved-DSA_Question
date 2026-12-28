@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0041-first-missing-positive) |
 | [0056-merge-intervals](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0057-insert-interval) |
+| [0059-spiral-matrix-ii](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0073-set-matrix-zeroes) |
 | [0090-subsets-ii](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0090-subsets-ii) |
 | [0179-largest-number](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0179-largest-number) |
@@ -280,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0059-spiral-matrix-ii](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0059-spiral-matrix-ii) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1929-concatenation-of-array](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/1929-concatenation-of-array) |
 | [2365-task-scheduler-ii](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/2365-task-scheduler-ii) |
@@ -294,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0059-spiral-matrix-ii](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0073-set-matrix-zeroes) |
 | [0835-image-overlap](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0835-image-overlap) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
