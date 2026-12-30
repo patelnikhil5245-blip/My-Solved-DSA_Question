@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0059-spiral-matrix-ii) |
 | [0064-minimum-path-sum](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0073-set-matrix-zeroes) |
+| [0074-search-a-2d-matrix](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0074-search-a-2d-matrix) |
 | [0090-subsets-ii](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0090-subsets-ii) |
 | [0179-largest-number](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0179-largest-number) |
 | [0198-house-robber](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0198-house-robber) |
@@ -305,12 +306,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0059-spiral-matrix-ii) |
 | [0064-minimum-path-sum](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0073-set-matrix-zeroes) |
+| [0074-search-a-2d-matrix](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0074-search-a-2d-matrix) |
 | [0835-image-overlap](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0835-image-overlap) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [3665-twisted-mirror-path-count](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/3665-twisted-mirror-path-count) |
 ## Binary Search
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0074-search-a-2d-matrix) |
 | [0209-minimum-size-subarray-sum](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0209-minimum-size-subarray-sum) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0658-find-k-closest-elements](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0658-find-k-closest-elements) |
