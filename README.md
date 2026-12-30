@@ -385,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0039-combination-sum) |
+| [0077-combinations](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0077-combinations) |
 | [0090-subsets-ii](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/patelnikhil5245-blip/My-Solved-DSA_Question/tree/master/0113-path-sum-ii) |
 ## Heap (Priority Queue)
